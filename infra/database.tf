@@ -20,7 +20,7 @@ resource "aws_db_instance" "tasks" {
   vpc_security_group_ids = [aws_security_group.db.id]
 
   # not reachable from the internet, only from inside the VPC
-  publicly_accessible = true
+  publicly_accessible = false
   multi_az            = false
 
   # week 3 only. The Recover it groups will change both of these.

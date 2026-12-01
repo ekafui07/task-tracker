@@ -1,16 +1,16 @@
 variable "region" {
-  description = "eu-west-1"
+  description = "AWS region. Everyone in the cohort uses the same one."
   type        = string
 }
 
 variable "group_name" {
-  description = "group3a"
+  description = "Short group name, used as a prefix on every resource"
   type        = string
   # keep it short - some AWS names have a 32 character limit
 }
 
 variable "image_tag" {
-  description = "latest"
+  description = "Which image tag in ECR to deploy"
   type        = string
   default     = "v1"
 }
